@@ -90,6 +90,7 @@ func _input(event:InputEvent) -> void:
 func _process(_delta: float) -> void:
 	#for obj in interactable_objects:
 		#obj.scale = Vector3.ONE
+	var close_object_interactable = false
 	if $neck/ShapeCast3D.is_colliding():
 		for i in range($neck/ShapeCast3D.get_collision_count()):
 			var close_object = $neck/ShapeCast3D.get_collider(i)
@@ -152,12 +153,16 @@ func _process(_delta: float) -> void:
 					print("flashlight")
 					flashlight.visible = false
 					$neck/flashlight.visible = true
+					interactable_objects.erase(flashlight)
 			if close_object in interactable_objects:
 				#close_object.scale = Vector3(1.1,1.1,1.1)
 				$"../indicator_light".position = close_object.position
+				close_object_interactable = true
+				print(close_object)
 			#else:
 				#close_object.scale = Vector3(1,1,1)
 				#$"../indicator_light".visible = false
+	$"../indicator_light".visible = close_object_interactable
 	if $neck/RayCast3D.is_colliding():
 		var raycast_close_object = $neck/RayCast3D.get_collider()
 		if raycast_close_object == lever:
