@@ -47,7 +47,7 @@ func _ready():
 		key_picture_staticbody,
 		key_picture,
 		electrical_box,
-		#flashlight
+		flashlight
 	]
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -88,8 +88,8 @@ func _input(event:InputEvent) -> void:
 				neck.rotation_degrees.x = -90
 				
 func _process(_delta: float) -> void:
-	for obj in interactable_objects:
-		obj.scale = Vector3.ONE
+	#for obj in interactable_objects:
+		#obj.scale = Vector3.ONE
 	if $neck/ShapeCast3D.is_colliding():
 		for i in range($neck/ShapeCast3D.get_collision_count()):
 			var close_object = $neck/ShapeCast3D.get_collider(i)
@@ -154,9 +154,10 @@ func _process(_delta: float) -> void:
 					$neck/flashlight.visible = true
 			if close_object in interactable_objects:
 				#close_object.scale = Vector3(1.1,1.1,1.1)
-				pass
+				$"../indicator_light".position = close_object.position
 			#else:
 				#close_object.scale = Vector3(1,1,1)
+				#$"../indicator_light".visible = false
 	if $neck/RayCast3D.is_colliding():
 		var raycast_close_object = $neck/RayCast3D.get_collider()
 		if raycast_close_object == lever:

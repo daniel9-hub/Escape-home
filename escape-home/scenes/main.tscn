@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://4go81qfdimsr" path="res://scripts/torch3.gd" id="11_eb6dy"]
 [ext_resource type="Script" uid="uid://82dalrinq7v3" path="res://scripts/secret_wall.gd" id="11_ya4ey"]
 [ext_resource type="PackedScene" uid="uid://dy5uwnv6hukfc" path="res://scenes/bookstand1.tscn" id="13_trceg"]
+[ext_resource type="Texture2D" uid="uid://bicnp24388bbi" path="res://blender-and-glb-files/textures/house_wall.001.png" id="14_gqmmt"]
 [ext_resource type="PackedScene" uid="uid://cgdpnobf6jvbv" path="res://electrical_box.tscn" id="15_jkv2x"]
 [ext_resource type="PackedScene" uid="uid://cnbhtbrfmnukw" path="res://scenes/electrical_game.tscn" id="16_jbj1t"]
 [ext_resource type="ArrayMesh" uid="uid://c7yco71g4ftgu" path="res://meshes/table.obj" id="17_muem4"]
@@ -56,6 +57,7 @@ size = Vector3(2, 2.3, 0.3)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ya4ey"]
 albedo_color = Color(0.58431375, 0.58431375, 0, 1)
+albedo_texture = ExtResource("14_gqmmt")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_choun"]
 size = Vector3(2, 2.3, 0.3)
@@ -235,3 +237,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27454764, -0.7209528)
 collision_layer = 2
 collision_mask = 2
 freeze_mode = 0
+
+[node name="indicator_light" type="OmniLight3D" parent="." unique_id=1229687200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -23.66293, 0)
