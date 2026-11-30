@@ -102,6 +102,7 @@ mesh = SubResource("BoxMesh_tugg1")
 shape = SubResource("BoxShape3D_tugg1")
 
 [node name="house" parent="." unique_id=363629378 instance=ExtResource("2_o6xl0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0006747842, 0.00042688847, 0.0006222725)
 
 [node name="couch" parent="." unique_id=1505873417 instance=ExtResource("3_tipki")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.053423, -0.15, 3.4901755)
