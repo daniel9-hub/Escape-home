@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bjspn8fxcccfp"]
 
-[ext_resource type="Script" uid="uid://d1ob3kxgx50ju" path="res://door_key_code.gd" id="1_nvjmm"]
-[ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="1_tmb6k"]
+[ext_resource type="Script" uid="uid://d1ob3kxgx50ju" path="res://door_key_code.gd" id="1_4swqm"]
+[ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="2_w41gr"]
 
-[node name="Node2D" type="Node2D" unique_id=435319188]
-script = ExtResource("1_nvjmm")
+[node name="keypad" type="Node2D" unique_id=435319188]
+script = ExtResource("1_4swqm")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=694799851]
 
@@ -27,7 +27,7 @@ offset_top = 238.0
 offset_right = 90.0
 offset_bottom = 366.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 
 [node name="1" type="TextureButton" parent="." unique_id=9711131]
 offset_left = -139.0
@@ -35,7 +35,7 @@ offset_top = 141.0
 offset_right = -11.0
 offset_bottom = 269.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="2" type="TextureButton" parent="." unique_id=865009666]
@@ -44,7 +44,7 @@ offset_top = 141.0
 offset_right = 91.0
 offset_bottom = 269.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="3" type="TextureButton" parent="." unique_id=1656599563]
@@ -53,7 +53,7 @@ offset_top = 140.0
 offset_right = 187.0
 offset_bottom = 268.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="4" type="TextureButton" parent="." unique_id=169371574]
@@ -62,7 +62,7 @@ offset_top = 47.0
 offset_right = -11.0
 offset_bottom = 175.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="5" type="TextureButton" parent="." unique_id=1044388278]
@@ -71,7 +71,7 @@ offset_top = 47.0
 offset_right = 92.0
 offset_bottom = 175.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="6" type="TextureButton" parent="." unique_id=329341533]
@@ -80,7 +80,7 @@ offset_top = 45.0
 offset_right = 189.0
 offset_bottom = 173.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="7" type="TextureButton" parent="." unique_id=1979361364]
@@ -89,7 +89,7 @@ offset_top = -48.0
 offset_right = -10.0
 offset_bottom = 80.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="8" type="TextureButton" parent="." unique_id=1434693027]
@@ -98,7 +98,7 @@ offset_top = -48.0
 offset_right = 89.0
 offset_bottom = 80.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="9" type="TextureButton" parent="." unique_id=2062701347]
@@ -107,5 +107,5 @@ offset_top = -49.0
 offset_right = 190.0
 offset_bottom = 79.0
 scale = Vector2(0.6, 0.6)
-texture_normal = ExtResource("1_tmb6k")
+texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
