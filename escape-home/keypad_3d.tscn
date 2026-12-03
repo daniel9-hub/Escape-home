@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://lpq30hmjqqmw"]
+
+[ext_resource type="ArrayMesh" uid="uid://couqothg4u4fs" path="res://meshes/keypad.obj" id="1_ijtfv"]
+[ext_resource type="Texture2D" uid="uid://grpsene5seqp" path="res://blender-and-glb-files/textures/keypad_texture.001.png" id="2_b7ipp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bx3dq"]
+albedo_texture = ExtResource("2_b7ipp")
+
+[node name="keypad3d" type="Node3D" unique_id=1668701326]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1969775863]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=697931927]
+mesh = ExtResource("1_ijtfv")
+surface_material_override/0 = SubResource("StandardMaterial3D_bx3dq")

@@ -225,8 +225,9 @@ visible = false
 position = Vector2(288, 163)
 
 [node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=2006196080]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3020749, 0.1229355, -0.96826243)
-collision_layer = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1846042, 0.1229355, 3.355532)
+collision_layer = 3
+collision_mask = 3
 mass = 10.0
 continuous_cd = true
 
@@ -238,7 +239,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_rglvs")
 shape = SubResource("ConvexPolygonShape3D_0ld40")
 
 [node name="flashlight" parent="." unique_id=1416407502 instance=ExtResource("19_0ld40")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27454764, -0.7209528)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8825293, 0.27454764, 3.6028416)
 collision_layer = 2
 collision_mask = 2
 freeze_mode = 0
