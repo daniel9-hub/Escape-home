@@ -10,9 +10,9 @@ script = ExtResource("1_4swqm")
 
 [node name="Panel" type="Panel" parent="." unique_id=916794500]
 offset_left = -100.0
-offset_top = -191.99
+offset_top = -123.0
 offset_right = 100.0
-offset_bottom = -151.99
+offset_bottom = -83.0
 
 [node name="Label" type="Label" parent="Panel" unique_id=395324029]
 layout_mode = 0
@@ -48,9 +48,9 @@ texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="3" type="TextureButton" parent="." unique_id=1656599563]
-offset_left = 59.0
+offset_left = 57.0
 offset_top = 140.0
-offset_right = 187.0
+offset_right = 185.0
 offset_bottom = 268.0
 scale = Vector2(0.6, 0.6)
 texture_normal = ExtResource("2_w41gr")
@@ -75,9 +75,9 @@ texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="6" type="TextureButton" parent="." unique_id=329341533]
-offset_left = 61.0
+offset_left = 59.0
 offset_top = 45.0
-offset_right = 189.0
+offset_right = 187.0
 offset_bottom = 173.0
 scale = Vector2(0.6, 0.6)
 texture_normal = ExtResource("2_w41gr")
@@ -102,9 +102,9 @@ texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
 
 [node name="9" type="TextureButton" parent="." unique_id=2062701347]
-offset_left = 62.0
+offset_left = 60.0
 offset_top = -49.0
-offset_right = 190.0
+offset_right = 188.0
 offset_bottom = 79.0
 scale = Vector2(0.6, 0.6)
 texture_normal = ExtResource("2_w41gr")
