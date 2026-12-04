@@ -3,23 +3,30 @@
 [ext_resource type="Script" uid="uid://d1ob3kxgx50ju" path="res://door_key_code.gd" id="1_4swqm"]
 [ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="2_w41gr"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_4swqm"]
+font_size = 24
+font_color = Color(0.04066339, 0.73471195, 0.82915074, 1)
+outline_size = 4
+outline_color = Color(4.3317677e-06, 0.5333968, 0.6699122, 1)
+
 [node name="keypad" type="Node2D" unique_id=435319188]
 script = ExtResource("1_4swqm")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=694799851]
 
 [node name="Panel" type="Panel" parent="." unique_id=916794500]
+visible = false
 offset_left = -100.0
 offset_top = -123.0
 offset_right = 100.0
 offset_bottom = -83.0
 
-[node name="Label" type="Label" parent="Panel" unique_id=395324029]
-layout_mode = 0
-offset_left = 3.0
-offset_top = 7.9900055
-offset_right = 43.0
-offset_bottom = 30.990005
+[node name="Label" type="Label" parent="." unique_id=395324029]
+offset_left = -97.0
+offset_top = -115.009995
+offset_right = -57.0
+offset_bottom = -92.009995
+label_settings = SubResource("LabelSettings_4swqm")
 
 [node name="0" type="TextureButton" parent="." unique_id=399874374]
 offset_left = -38.0
@@ -106,6 +113,24 @@ offset_left = 60.0
 offset_top = -49.0
 offset_right = 188.0
 offset_bottom = 79.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("2_w41gr")
+metadata/_edit_use_anchors_ = true
+
+[node name="10" type="TextureButton" parent="." unique_id=1482804576]
+offset_left = 57.000004
+offset_top = 237.00002
+offset_right = 185.0
+offset_bottom = 365.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("2_w41gr")
+metadata/_edit_use_anchors_ = true
+
+[node name="11" type="TextureButton" parent="." unique_id=2065817075]
+offset_left = -139.0
+offset_top = 237.00002
+offset_right = -11.0
+offset_bottom = 365.0
 scale = Vector2(0.6, 0.6)
 texture_normal = ExtResource("2_w41gr")
 metadata/_edit_use_anchors_ = true
