@@ -20,6 +20,7 @@
 [ext_resource type="ArrayMesh" uid="uid://c7yco71g4ftgu" path="res://meshes/table.obj" id="17_muem4"]
 [ext_resource type="Texture2D" uid="uid://b544eu632ty72" path="res://meshes/table_texture.png" id="18_dp3eg"]
 [ext_resource type="PackedScene" uid="uid://dy2rxw7arfpc2" path="res://flashlight.tscn" id="19_0ld40"]
+[ext_resource type="PackedScene" uid="uid://lpq30hmjqqmw" path="res://keypad_3d.tscn" id="21_yc10j"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jbj1t"]
 sky_top_color = Color(0.0052249613, 0.003483751, 0.048530936, 1)
@@ -251,3 +252,6 @@ omni_range = 0.12
 [node name="indicator_light" type="OmniLight3D" parent="." unique_id=1229687200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -23.66293, 0)
 omni_range = 2.593
+
+[node name="keypad3d" parent="." unique_id=1668701326 instance=ExtResource("21_yc10j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2132922, 0)
