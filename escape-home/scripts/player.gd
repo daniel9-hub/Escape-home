@@ -161,6 +161,10 @@ func _process(_delta: float) -> void:
 				print("keypad")
 				if Input.is_action_just_pressed("interact"):
 					switch_camera2()
+			elif close_object == $"../tv":
+				if $"../electrical_game".completed == true:
+					if $neck/Camera3D.is_current():
+						switch_camera3()
 			if close_object in interactable_objects:
 				#close_object.scale = Vector3(1.1,1.1,1.1)
 				$"../indicator_light".position = close_object.position
@@ -242,4 +246,13 @@ func switch_camera2():
 	else:
 		$neck/Camera3D.make_current()
 		keypad.active = false
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+func switch_camera3():
+	if $neck/Camera3D.is_current():
+		$"../tv/Camera3D".make_current()
+		$"../tv/CanvasLayer/tv".visible = true
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	else:
+		$neck/Camera3D.make_current()
+		$"../tv/CanvasLayer/tv".visible = false
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

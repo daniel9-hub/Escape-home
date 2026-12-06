@@ -18,5 +18,7 @@ func _process(delta: float) -> void:
 	if rad_to_deg(angle) > -80 and rad_to_deg(angle) < -60:
 		#print("1")
 		$"../Label".visible = true
+		if $"../Label2".visible == true:
+			$"../../../../CharacterBody3D".switch_camera3()
 	else:
 		$"../Label".visible = false

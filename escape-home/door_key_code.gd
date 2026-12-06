@@ -37,6 +37,9 @@ func _on_enter_pressed():
 		if number_label.text == "1549":
 			print("correct")
 			number_label.text = "CORRECT"
+			$"../../../door".rotation = Vector3.ZERO
+			$"../../../door".position -= Vector3(1,0,-0.8)
+			$"../../../CharacterBody3D".switch_camera2()
 		else:
 			number_label.text = "INCORRECT"
 			await get_tree().create_timer(0.7).timeout
