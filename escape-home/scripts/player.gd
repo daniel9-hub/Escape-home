@@ -22,6 +22,8 @@ const JUMP_VELOCITY = 4.5
 @onready var key_picture = get_tree().current_scene.get_node("bookshelf/key_picture")
 @onready var electrical_box = get_tree().current_scene.get_node("electrical_box")
 @onready var flashlight = get_tree().current_scene.get_node("flashlight")
+@onready var keypad = get_tree().current_scene.get_node("keypad3d/CanvasLayer/keypad")
+@onready var keypad_staticbody = get_tree().current_scene.get_node("keypad3d/StaticBody3D")
 var l1 = false
 var l2 = false
 var l3 = false
@@ -47,7 +49,8 @@ func _ready():
 		key_picture_staticbody,
 		key_picture,
 		electrical_box,
-		flashlight
+		flashlight,
+		keypad_staticbody
 	]
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -73,7 +76,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _input(event:InputEvent) -> void:
-	if event is InputEventMouseButton and bookstand1.active == false and electrical_box.active == false:
+	if event is InputEventMouseButton and bookstand1.active == false and electrical_box.active == false and keypad.active == false:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	elif event.is_action_pressed("ui_cancel"):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -154,6 +157,10 @@ func _process(_delta: float) -> void:
 					flashlight.visible = false
 					$neck/flashlight.visible = true
 					interactable_objects.erase(flashlight)
+			elif close_object == keypad_staticbody:
+				print("keypad")
+				if Input.is_action_just_pressed("interact"):
+					switch_camera2()
 			if close_object in interactable_objects:
 				#close_object.scale = Vector3(1.1,1.1,1.1)
 				$"../indicator_light".position = close_object.position
@@ -227,3 +234,12 @@ func switch_camera():
 		$neck/Camera3D.make_current()
 		bookstand1.active = false
 		bookstand1.get_node("CanvasLayer").visible = false
+func switch_camera2():
+	if keypad.active == false:
+		$"../keypad3d/Camera3D".make_current()
+		keypad.active = true
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	else:
+		$neck/Camera3D.make_current()
+		keypad.active = false
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

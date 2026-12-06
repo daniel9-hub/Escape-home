@@ -1,3 +1,19 @@
 [gd_scene format=3 uid="uid://ba7fgf85miblm"]
 
+[ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="1_1yijx"]
+[ext_resource type="Script" uid="uid://jp4pldbk08j3" path="res://antenna.gd" id="2_06tmt"]
+
 [node name="tv" type="Node2D" unique_id=1998625027]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=425919199]
+position = Vector2(0, 136)
+scale = Vector2(2, 2)
+texture = ExtResource("1_1yijx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=699287597]
+
+[node name="antenna" type="Sprite2D" parent="." unique_id=2039663058]
+position = Vector2(-2, -61)
+scale = Vector2(0.1328125, 1)
+texture = ExtResource("1_1yijx")
+script = ExtResource("2_06tmt")
