@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://ba7fgf85miblm"]
+
+[ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="1_1yijx"]
+[ext_resource type="Script" uid="uid://jp4pldbk08j3" path="res://antenna.gd" id="2_06tmt"]
+[ext_resource type="Script" uid="uid://uxw66tc5368n" path="res://antenna2.gd" id="3_rlxh4"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rlxh4"]
+radius = 5.0
+height = 208.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_arbd3"]
+radius = 5.0
+height = 208.0
+
+[node name="tv" type="Node2D" unique_id=1998625027]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=425919199]
+position = Vector2(0, 136)
+scale = Vector2(2, 2)
+texture = ExtResource("1_1yijx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=699287597]
+
+[node name="Line2D" type="Line2D" parent="." unique_id=2111267567]
+position = Vector2(-62, 9)
+points = PackedVector2Array(0, 0, 0, -208)
+script = ExtResource("2_06tmt")
+
+[node name="Area2D" type="Area2D" parent="Line2D" unique_id=1598153212]
+collision_layer = 7
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Line2D/Area2D" unique_id=826682299]
+position = Vector2(0, -104)
+shape = SubResource("CapsuleShape2D_rlxh4")
+
+[node name="Line2D2" type="Line2D" parent="." unique_id=1096574043]
+position = Vector2(58, 9)
+points = PackedVector2Array(0, 0, 0, -208)
+script = ExtResource("3_rlxh4")
+
+[node name="Area2D" type="Area2D" parent="Line2D2" unique_id=215132062]
+collision_layer = 7
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Line2D2/Area2D" unique_id=1465772027]
+position = Vector2(0, -104)
+shape = SubResource("CapsuleShape2D_arbd3")

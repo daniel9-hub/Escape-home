@@ -2,6 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="1_1yijx"]
 [ext_resource type="Script" uid="uid://jp4pldbk08j3" path="res://antenna.gd" id="2_06tmt"]
+[ext_resource type="Script" uid="uid://uxw66tc5368n" path="res://antenna2.gd" id="3_rlxh4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rlxh4"]
+font_size = 50
+font_color = Color(0, 0, 0, 1)
 
 [node name="tv" type="Node2D" unique_id=1998625027]
 
@@ -12,8 +17,28 @@ texture = ExtResource("1_1yijx")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=699287597]
 
-[node name="antenna" type="Sprite2D" parent="." unique_id=2039663058]
-position = Vector2(-2, -61)
-scale = Vector2(0.1328125, 1)
-texture = ExtResource("1_1yijx")
+[node name="Line2D" type="Line2D" parent="." unique_id=2111267567]
+position = Vector2(-62, 9)
+points = PackedVector2Array(0, 0, 0, -208)
 script = ExtResource("2_06tmt")
+
+[node name="Line2D2" type="Line2D" parent="." unique_id=1096574043]
+position = Vector2(58, 9)
+points = PackedVector2Array(0, 0, 0, -208)
+script = ExtResource("3_rlxh4")
+
+[node name="Label" type="Label" parent="." unique_id=2087062028]
+offset_left = -58.0
+offset_top = 98.0
+offset_right = -1.0
+offset_bottom = 167.0
+text = "15"
+label_settings = SubResource("LabelSettings_rlxh4")
+
+[node name="Label2" type="Label" parent="." unique_id=1705221595]
+offset_left = -3.0
+offset_top = 97.0
+offset_right = 54.0
+offset_bottom = 166.0
+text = "49"
+label_settings = SubResource("LabelSettings_rlxh4")
