@@ -254,4 +254,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -23.66293, 0)
 omni_range = 2.593
 
 [node name="keypad3d" parent="." unique_id=1668701326 instance=ExtResource("21_yc10j")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049660206, 1.2132922, 0)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.29173642, 0.80333376, -4.637699)

@@ -30,6 +30,8 @@ position = Vector2(577, 240)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.75407183, 0, 0)
 fov = 49.8
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=595368468]
-transform = Transform3D(-0.033723325, 0, 0.99943125, 0, 1, 0, -0.99943125, 0, -0.033723325, 2.7657654, 0, 0)
+[node name="DirectionalLight3D" type="SpotLight3D" parent="." unique_id=1496638688]
+transform = Transform3D(-0.033723325, 0, 0.99943125, 0, 1, 0, -0.99943125, 0, -0.033723325, 2.7657654, 0, -0.07906361)
 light_energy = 2.0
+spot_range = 2.7030797
+spot_angle = 6.759794

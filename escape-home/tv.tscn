@@ -36,9 +36,8 @@ text = "15"
 label_settings = SubResource("LabelSettings_rlxh4")
 
 [node name="Label2" type="Label" parent="." unique_id=1705221595]
-offset_left = -3.0
-offset_top = 97.0
-offset_right = 54.0
-offset_bottom = 166.0
+offset_top = 98.0
+offset_right = 57.0
+offset_bottom = 167.0
 text = "49"
 label_settings = SubResource("LabelSettings_rlxh4")

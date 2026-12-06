@@ -12,7 +12,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if number_label.text == "1549":
+		print("correct")
 func _on_number_pressed(number):#number
 	if active:
 		number_label.text += str(number)
