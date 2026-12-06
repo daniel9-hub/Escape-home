@@ -8,12 +8,13 @@ func _ready() -> void:
 		button.pressed.connect(_on_number_pressed.bind(i))
 		var clear_button = get_node("11")
 		clear_button.pressed.connect(_on_clear_pressed)
+		var enter_button = get_node("10")
+		enter_button.pressed.connect(_on_enter_pressed)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if number_label.text == "1549":
-		print("correct")
+	pass
 func _on_number_pressed(number):#number
 	if active:
 		number_label.text += str(number)
@@ -28,3 +29,15 @@ func _on_clear_pressed():
 		$"../../StaticBody3D/keypad/11".position.x -= 0.01
 		await get_tree().create_timer(0.3).timeout
 		$"../../StaticBody3D/keypad/11".position.x += 0.01
+func _on_enter_pressed():
+	if active:
+		$"../../StaticBody3D/keypad/10".position.x -= 0.01
+		await get_tree().create_timer(0.3).timeout
+		$"../../StaticBody3D/keypad/10".position.x += 0.01
+		if number_label.text == "1549":
+			print("correct")
+			number_label.text = "CORRECT"
+		else:
+			number_label.text = "INCORRECT"
+			await get_tree().create_timer(0.7).timeout
+			number_label.text = ""
