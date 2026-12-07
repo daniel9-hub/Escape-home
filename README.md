@@ -14,6 +14,7 @@ I made this game because i wanted to learn how to make 3d games in godot.
 ## Where to play
 - https://daniel985.itch.io/escape-home
 - the game is played on the web so there is no need to download anything
+- when starting, click the game to capture your mouse and when you want to quit, press ESC and the mouse will be released
 # Screenshots
 <img width="1158" height="718" alt="Screenshot 2026-11-30 183823" src="https://github.com/user-attachments/assets/736d4258-9a95-47d8-8312-dd667fe72ee0" />
 
