@@ -1,5 +1,6 @@
 extends Line2D
 var mouse_pressed
+var completed = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -19,6 +20,10 @@ func _process(delta: float) -> void:
 		#print("1")
 		$"../Label".visible = true
 		if $"../Label2".visible == true:
-			$"../../../../CharacterBody3D".switch_camera3()
+			if completed == false:
+				$"../../../../CharacterBody3D".switch_camera3()
+				$"../Label".visible = false
+				$"../Label2".visible = false
+				completed = true
 	else:
 		$"../Label".visible = false
