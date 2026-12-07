@@ -76,6 +76,19 @@ size = Vector3(0.7, 0.6, 0.5)
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_yc10j"]
 data = PackedVector3Array(-0.35, 0.29999998, 0.25, 0.35, 0.29999998, 0.25, -0.35, -0.29999998, 0.25, 0.35, 0.29999998, 0.25, 0.35, -0.29999998, 0.25, -0.35, -0.29999998, 0.25, 0.35, 0.29999998, -0.25, -0.35, 0.29999998, -0.25, 0.35, -0.29999998, -0.25, -0.35, 0.29999998, -0.25, -0.35, -0.29999998, -0.25, 0.35, -0.29999998, -0.25, 0.35, 0.29999998, 0.25, 0.35, 0.29999998, -0.25, 0.35, -0.29999998, 0.25, 0.35, 0.29999998, -0.25, 0.35, -0.29999998, -0.25, 0.35, -0.29999998, 0.25, -0.35, 0.29999998, -0.25, -0.35, 0.29999998, 0.25, -0.35, -0.29999998, -0.25, -0.35, 0.29999998, 0.25, -0.35, -0.29999998, 0.25, -0.35, -0.29999998, -0.25, 0.35, 0.29999998, 0.25, -0.35, 0.29999998, 0.25, 0.35, 0.29999998, -0.25, -0.35, 0.29999998, 0.25, -0.35, 0.29999998, -0.25, 0.35, 0.29999998, -0.25, -0.35, -0.29999998, 0.25, 0.35, -0.29999998, 0.25, -0.35, -0.29999998, -0.25, 0.35, -0.29999998, 0.25, 0.35, -0.29999998, -0.25, -0.35, -0.29999998, -0.25)
 
+[sub_resource type="Gradient" id="Gradient_jscy8"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tugg1"]
+gradient = SubResource("Gradient_jscy8")
+
+[sub_resource type="Gradient" id="Gradient_pm3ni"]
+offsets = PackedFloat32Array(0.0056179776, 0.9831461)
+colors = PackedColorArray(0.46431172, 0.4497022, 0.8736697, 1, 0.4627451, 0.4509804, 0.8745098, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bx3dq"]
+gradient = SubResource("Gradient_pm3ni")
+
 [node name="Node3D" type="Node3D" unique_id=2043496046]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1568733429]
@@ -280,3 +293,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7857053, 0.09565312, -3.546
 
 [node name="tv" parent="tv/CanvasLayer" unique_id=1998625027 instance=ExtResource("22_jscy8")]
 visible = false
+position = Vector2(578, 241)
+
+[node name="Sprite3D" type="Sprite3D" parent="tv" unique_id=188590868]
+transform = Transform3D(0.86307997, 0, 0, 0, 0.79952407, 0, 0, 0, 1, 1.776118, -0.02288898, -4.16875)
+visible = false
+texture = SubResource("GradientTexture2D_tugg1")
+
+[node name="Sprite3D2" type="Sprite3D" parent="tv" unique_id=2002915646]
+transform = Transform3D(0.85799116, 0, 0, 0, 0.7701649, 0, 0, 0, 1, 1.7691509, -0.022125237, -4.1688747)
+texture = SubResource("GradientTexture2D_bx3dq")

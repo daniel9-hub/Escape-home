@@ -11,6 +11,7 @@ font_color = Color(0, 0, 0, 1)
 [node name="tv" type="Node2D" unique_id=1998625027]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=425919199]
+visible = false
 position = Vector2(0, 136)
 scale = Vector2(2, 2)
 texture = ExtResource("1_1yijx")
@@ -20,11 +21,13 @@ texture = ExtResource("1_1yijx")
 [node name="Line2D" type="Line2D" parent="." unique_id=2111267567]
 position = Vector2(-62, 9)
 points = PackedVector2Array(0, 0, 0, -208)
+default_color = Color(0.20784314, 0.20784314, 0.20784314, 1)
 script = ExtResource("2_06tmt")
 
 [node name="Line2D2" type="Line2D" parent="." unique_id=1096574043]
 position = Vector2(58, 9)
 points = PackedVector2Array(0, 0, 0, -208)
+default_color = Color(0.20784314, 0.20784314, 0.20784314, 1)
 script = ExtResource("3_rlxh4")
 
 [node name="Label" type="Label" parent="." unique_id=2087062028]

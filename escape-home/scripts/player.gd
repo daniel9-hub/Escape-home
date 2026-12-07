@@ -76,7 +76,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _input(event:InputEvent) -> void:
-	if event is InputEventMouseButton and bookstand1.active == false and electrical_box.active == false and keypad.active == false:
+	if event is InputEventMouseButton and bookstand1.active == false and electrical_box.active == false and keypad.active == false and $"../tv/CanvasLayer/tv".visible == false:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	elif event.is_action_pressed("ui_cancel"):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -162,9 +162,10 @@ func _process(_delta: float) -> void:
 				if Input.is_action_just_pressed("interact"):
 					switch_camera2()
 			elif close_object == $"../tv":
-				if $"../electrical_game".completed == true:
-					if $neck/Camera3D.is_current():
-						switch_camera3()
+				#if $"../electrical_game".completed == true:
+					if Input.is_action_just_pressed("interact"):
+						if $neck/Camera3D.is_current():
+							switch_camera3()
 			if close_object in interactable_objects:
 				#close_object.scale = Vector3(1.1,1.1,1.1)
 				$"../indicator_light".position = close_object.position
