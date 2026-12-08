@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dk8y1akl338rm" path="res://icon.svg" id="1_1yijx"]
 [ext_resource type="Script" uid="uid://jp4pldbk08j3" path="res://antenna.gd" id="2_06tmt"]
 [ext_resource type="Script" uid="uid://uxw66tc5368n" path="res://antenna2.gd" id="3_rlxh4"]
+[ext_resource type="Texture2D" uid="uid://cybt016hx2m7a" path="res://index.icon.png" id="4_arbd3"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rlxh4"]
 font_size = 50
@@ -44,3 +45,13 @@ offset_right = 57.0
 offset_bottom = 167.0
 text = "49"
 label_settings = SubResource("LabelSettings_rlxh4")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=69864344]
+offset_left = -343.0
+offset_top = -305.0
+offset_right = -215.0
+offset_bottom = -177.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("4_arbd3")
+
+[connection signal="pressed" from="TextureButton" to="Line2D" method="_on_texture_button_pressed"]

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bjspn8fxcccfp"]
 
 [ext_resource type="Script" uid="uid://d1ob3kxgx50ju" path="res://door_key_code.gd" id="1_4swqm"]
+[ext_resource type="Texture2D" uid="uid://cybt016hx2m7a" path="res://index.icon.png" id="2_4swqm"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4swqm"]
 font_size = 24
@@ -120,4 +121,13 @@ offset_top = 237.00002
 offset_right = -11.0
 offset_bottom = 365.0
 scale = Vector2(0.6, 0.6)
+metadata/_edit_use_anchors_ = true
+
+[node name="12" type="TextureButton" parent="." unique_id=2016132219]
+offset_left = -344.0
+offset_top = -222.0
+offset_right = -216.0
+offset_bottom = -94.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("2_4swqm")
 metadata/_edit_use_anchors_ = true

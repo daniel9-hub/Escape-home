@@ -10,7 +10,8 @@ func _ready() -> void:
 		clear_button.pressed.connect(_on_clear_pressed)
 		var enter_button = get_node("10")
 		enter_button.pressed.connect(_on_enter_pressed)
-
+		var escape_button = get_node("12")
+		escape_button.pressed.connect(_on_escape_pressed)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -44,3 +45,6 @@ func _on_enter_pressed():
 			number_label.text = "INCORRECT"
 			await get_tree().create_timer(0.7).timeout
 			number_label.text = ""
+func _on_escape_pressed():
+	visible = false
+	$"../../../CharacterBody3D".switch_camera2()

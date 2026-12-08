@@ -242,10 +242,12 @@ func switch_camera():
 func switch_camera2():
 	if keypad.active == false:
 		$"../keypad3d/Camera3D".make_current()
+		$"../keypad3d/CanvasLayer/keypad".visible = true
 		keypad.active = true
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	else:
 		$neck/Camera3D.make_current()
+		$"../keypad3d/CanvasLayer/keypad".visible = false
 		keypad.active = false
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 func switch_camera3():

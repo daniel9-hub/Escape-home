@@ -27,3 +27,7 @@ func _process(delta: float) -> void:
 				completed = true
 	else:
 		$"../Label".visible = false
+
+
+func _on_texture_button_pressed() -> void:
+	$"../../../../CharacterBody3D".switch_camera3()
