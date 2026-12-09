@@ -295,11 +295,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7857053, 0.09565312, -3.546
 visible = false
 position = Vector2(576, 323)
 
-[node name="Sprite3D" type="Sprite3D" parent="tv" unique_id=188590868]
+[node name="off" type="Sprite3D" parent="tv" unique_id=188590868]
 transform = Transform3D(0.86307997, 0, 0, 0, 0.79952407, 0, 0, 0, 1, 1.776118, -0.02288898, -4.16875)
-visible = false
 texture = SubResource("GradientTexture2D_tugg1")
 
-[node name="Sprite3D2" type="Sprite3D" parent="tv" unique_id=2002915646]
+[node name="on" type="Sprite3D" parent="tv" unique_id=2002915646]
 transform = Transform3D(0.85799116, 0, 0, 0, 0.7701649, 0, 0, 0, 1, 1.7691509, -0.022125237, -4.1688747)
+visible = false
 texture = SubResource("GradientTexture2D_bx3dq")

@@ -1,6 +1,8 @@
 extends Line2D
 var mouse_pressed
 var completed = false
+var rng = RandomNumberGenerator.new()
+var target_angle = rng.randf_range(0,-3.14159274101257 - deg_to_rad(10))
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -16,8 +18,8 @@ func _process(delta: float) -> void:
 			set_point_position(1, direction * 200)
 	var direction_angle = points[1] - points [0]
 	var angle = direction_angle.angle()
-	if rad_to_deg(angle) > -80 and rad_to_deg(angle) < -60:
-		#print("1")
+	if angle < target_angle and angle > target_angle - deg_to_rad(20):				#rad_to_deg(angle) >  rad_to_deg(target_angle) and rad_to_deg(angle) < rad_to_deg(target_angle-20):
+		print("1")
 		$"../Label".visible = true
 		$"../Label".text = $"../../../../keypad3d/CanvasLayer/keypad".code.substr(0,2)
 		if $"../Label2".visible == true:
@@ -28,6 +30,7 @@ func _process(delta: float) -> void:
 				completed = true
 	else:
 		$"../Label".visible = false
+	print(angle)
 
 
 func _on_texture_button_pressed() -> void:

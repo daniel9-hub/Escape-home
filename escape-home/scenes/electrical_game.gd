@@ -18,3 +18,5 @@ func _process(delta: float) -> void:
 						$"..".visible = true
 						completed = true
 						$"../electrical_box".active = false
+						$"../tv/off".visible = false
+						$"../tv/on".visible = true

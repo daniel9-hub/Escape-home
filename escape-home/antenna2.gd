@@ -1,5 +1,7 @@
 extends Line2D
 var mouse_pressed
+var rng = RandomNumberGenerator.new()
+var target_angle = rng.randf_range(0,-3.14159274101257 - deg_to_rad(10))
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -17,8 +19,8 @@ func _process(delta: float) -> void:
 	var angle = direction_angle.angle()
 		#if abs(angle_difference(angle, 340)) < deg_to_rad(5):
 			#print("2")
-	if rad_to_deg(angle) > -50 and rad_to_deg(angle) < -40:
-		#print("2")
+	if angle > target_angle and angle < target_angle + deg_to_rad(20):				#rad_to_deg(angle) > -50 and rad_to_deg(angle) < -40:
+		print("2")
 		$"../Label2".visible = true
 		$"../Label2".text = $"../../../../keypad3d/CanvasLayer/keypad".code.substr(2,2)
 	else:
