@@ -170,7 +170,7 @@ func _process(_delta: float) -> void:
 				#close_object.scale = Vector3(1.1,1.1,1.1)
 				$"../indicator_light".position = close_object.position
 				close_object_interactable = true
-				print(close_object)
+				#print(close_object)
 			#else:
 				#close_object.scale = Vector3(1,1,1)
 				#$"../indicator_light".visible = false

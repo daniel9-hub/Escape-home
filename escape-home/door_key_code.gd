@@ -1,6 +1,8 @@
 extends Node2D
 @onready var number_label = $Label	#$Panel/
 var active = false
+var code
+var rng = RandomNumberGenerator.new()
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for i in range(10):
@@ -12,7 +14,9 @@ func _ready() -> void:
 		enter_button.pressed.connect(_on_enter_pressed)
 		var escape_button = get_node("12")
 		escape_button.pressed.connect(_on_escape_pressed)
-
+		code = str(rng.randi_range(0, 9999)).pad_zeros(4)
+		
+		print(code)
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
@@ -35,7 +39,7 @@ func _on_enter_pressed():
 		$"../../StaticBody3D/keypad/10".position.x -= 0.01
 		await get_tree().create_timer(0.3).timeout
 		$"../../StaticBody3D/keypad/10".position.x += 0.01
-		if number_label.text == "1549":
+		if number_label.text == str(code):
 			print("correct")
 			number_label.text = "CORRECT"
 			$"../../../door".rotation = Vector3.ZERO

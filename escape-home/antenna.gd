@@ -19,6 +19,7 @@ func _process(delta: float) -> void:
 	if rad_to_deg(angle) > -80 and rad_to_deg(angle) < -60:
 		#print("1")
 		$"../Label".visible = true
+		$"../Label".text = $"../../../../keypad3d/CanvasLayer/keypad".code.substr(0,2)
 		if $"../Label2".visible == true:
 			if completed == false:
 				$"../../../../CharacterBody3D".switch_camera3()

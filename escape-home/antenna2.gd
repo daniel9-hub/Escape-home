@@ -20,5 +20,6 @@ func _process(delta: float) -> void:
 	if rad_to_deg(angle) > -50 and rad_to_deg(angle) < -40:
 		#print("2")
 		$"../Label2".visible = true
+		$"../Label2".text = $"../../../../keypad3d/CanvasLayer/keypad".code.substr(2,2)
 	else:
 		$"../Label2".visible = false
