@@ -61,7 +61,7 @@ albedo_texture = ExtResource("7_85g3d")
 size = Vector3(2, 2.3, 0.3)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ya4ey"]
-albedo_color = Color(0.58431375, 0.58431375, 0, 1)
+albedo_color = Color(0.6836763, 0.68367547, 1.1551381e-06, 1)
 albedo_texture = ExtResource("14_gqmmt")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_choun"]
@@ -241,7 +241,7 @@ transform = Transform3D(1.4917829, 0.1567927, 0, -0.1567927, 1.4917829, 0, 0, 0,
 script = ExtResource("11_eb6dy")
 
 [node name="Secret_wall" type="StaticBody3D" parent="." unique_id=1781341443]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.43, -0.099, -4.893)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.43, -0.099, -4.9)
 script = ExtResource("11_ya4ey")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Secret_wall" unique_id=1111611418]
@@ -289,7 +289,9 @@ omni_range = 0.12
 
 [node name="indicator_light" type="OmniLight3D" parent="." unique_id=1229687200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -23.66293, 0)
-omni_range = 2.593
+light_color = Color(0.69886655, 0.64805114, 0.9999997, 1)
+light_energy = 0.52
+omni_range = 2.443
 
 [node name="keypad3d" parent="." unique_id=1668701326 instance=ExtResource("21_yc10j")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.29173642, 0.80333376, -4.637699)
@@ -345,5 +347,7 @@ omni_range = 18.745
 omni_shadow_mode = 0
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=730424591]
-generate_probes_subdiv = 3
+quality = 3
+bounces = 5
+generate_probes_subdiv = 4
 light_data = ExtResource("23_pm3ni")
