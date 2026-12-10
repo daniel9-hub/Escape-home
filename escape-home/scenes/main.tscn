@@ -86,12 +86,25 @@ colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_tugg1"]
 gradient = SubResource("Gradient_jscy8")
 
+[sub_resource type="PlaneMesh" id="PlaneMesh_bx3dq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pm3ni"]
+albedo_color = Color(0.49747366, 0.49747372, 0.49747354, 1)
+metallic = 1.0
+roughness = 0.46
+
 [sub_resource type="Gradient" id="Gradient_pm3ni"]
 offsets = PackedFloat32Array(0.0056179776, 0.9831461)
 colors = PackedColorArray(0.46431172, 0.4497022, 0.8736697, 1, 0.4627451, 0.4509804, 0.8745098, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_bx3dq"]
 gradient = SubResource("Gradient_pm3ni")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tugg1"]
+albedo_color = Color(0.4627451, 0.4509804, 0.8745098, 1)
+emission_enabled = true
+emission = Color(0.23718, 0.20421657, 0.55556655, 1)
+emission_energy_multiplier = 5.68
 
 [node name="Node3D" type="Node3D" unique_id=2043496046]
 
@@ -304,10 +317,26 @@ position = Vector2(576, 323)
 transform = Transform3D(0.86307997, 0, 0, 0, 0.79952407, 0, 0, 0, 1, 1.776118, -0.02288898, -4.16875)
 texture = SubResource("GradientTexture2D_tugg1")
 
+[node name="MeshInstance3D" type="MeshInstance3D" parent="tv/off" unique_id=1353316829]
+transform = Transform3D(0.32999998, 0, 0, 0, -1.4424758e-08, -0.33000004, 0, 0.33, -1.4424758e-08, 0, 0, 0.0013160706)
+mesh = SubResource("PlaneMesh_bx3dq")
+surface_material_override/0 = SubResource("StandardMaterial3D_pm3ni")
+
 [node name="on" type="Sprite3D" parent="tv" unique_id=2002915646]
 transform = Transform3D(0.85799116, 0, 0, 0, 0.7701649, 0, 0, 0, 1, 1.7691509, -0.022125237, -4.1688747)
 visible = false
 texture = SubResource("GradientTexture2D_bx3dq")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="tv/on" unique_id=362811151]
+transform = Transform3D(1.1655132, 0, 0, 0, -1.1173065, 0.66146004, 0, -0.5094332, -0.86051023, 0, 0.12546386, -0.23410511)
+light_color = Color(0.4627451, 0.4509804, 0.8745098, 1)
+light_energy = 3.455
+spot_range = 1.575
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="tv/on" unique_id=1394531277]
+transform = Transform3D(0.32999998, 0, 0, 0, -1.4424758e-08, -0.33000004, 0, 0.33, -1.4424758e-08, 0, 0, 0.0013160706)
+mesh = SubResource("PlaneMesh_bx3dq")
+surface_material_override/0 = SubResource("StandardMaterial3D_tugg1")
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1073835046]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8470799, 0)
