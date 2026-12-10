@@ -13,6 +13,7 @@ size = Vector3(0.4, 2, 1.2)
 script = ExtResource("1_iit53")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=580430244]
+gi_mode = 2
 mesh = ExtResource("1_d4oew")
 surface_material_override/0 = SubResource("StandardMaterial3D_hfkix")
 
