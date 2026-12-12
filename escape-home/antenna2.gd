@@ -19,7 +19,7 @@ func _process(delta: float) -> void:
 	var angle = direction_angle.angle()
 		#if abs(angle_difference(angle, 340)) < deg_to_rad(5):
 			#print("2")
-	if angle > target_angle and angle < target_angle + deg_to_rad(20):				#rad_to_deg(angle) > -50 and rad_to_deg(angle) < -40:
+	if angle > target_angle and angle < target_angle + deg_to_rad(20) and $"../../../../electrical_game".completed == true:				#rad_to_deg(angle) > -50 and rad_to_deg(angle) < -40:
 		print("2")
 		$"../Label2".visible = true
 		$"../Label2".text = $"../../../../keypad3d/CanvasLayer/keypad".code.substr(2,2)

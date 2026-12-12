@@ -18,7 +18,7 @@ func _process(delta: float) -> void:
 			set_point_position(1, direction * 200)
 	var direction_angle = points[1] - points [0]
 	var angle = direction_angle.angle()
-	if angle < target_angle and angle > target_angle - deg_to_rad(20):				#rad_to_deg(angle) >  rad_to_deg(target_angle) and rad_to_deg(angle) < rad_to_deg(target_angle-20):
+	if angle < target_angle and angle > target_angle - deg_to_rad(20) and $"../../../../electrical_game".completed == true:				#rad_to_deg(angle) >  rad_to_deg(target_angle) and rad_to_deg(angle) < rad_to_deg(target_angle-20):
 		print("1")
 		$"../Label".visible = true
 		$"../Label".text = $"../../../../keypad3d/CanvasLayer/keypad".code.substr(0,2)
