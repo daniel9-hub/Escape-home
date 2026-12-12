@@ -1,12 +1,49 @@
 [gd_scene format=3 uid="uid://cuvx84q74vd1h"]
 
+[ext_resource type="Script" uid="uid://qoy6ofqgxei7" path="res://scenes/torch_flicker.gd" id="1_my26j"]
 [ext_resource type="ArrayMesh" uid="uid://kw34ru0ayc41" path="res://meshes/torch.obj" id="1_pa17o"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pa17o"]
 size = Vector3(0.071282, 0.534457, 0.07188)
 
+[sub_resource type="Animation" id="Animation_d4v33"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OmniLight3D:light_energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.75, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_my26j"]
+resource_name = "new_animation"
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OmniLight3D:light_energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2),
+"points": PackedFloat32Array(0.75, -0.25, 0, 0.25, 0, 0.66, -0.033333335, -0.044999998, 0, 0, 0.775, -0.016696407, -0.034166675, 0, 0, 0.575, -0.0030492148, 0.08, 0, 0, 0.76, -0.005194962, -0.09916666, 0, 0, 0.65, -0.015246084, 0.06666666, 0, 0, 0.6, -0.010728727, 0.03916667, 0, 0, 0.755, -0.006888976, -0.008333336, 0, 0, 0.665, -0.015697818, 0, 0, 0, 0.77, -0.014003813, -0.105000004, 0, 0, 0.6, -0.016601285, 0.051666677, 0, 0, 0.755, -0.014342616, 0.03666666, 0, 0, 0.57, -0.008107394, 0.023333332, 0, 0),
+"times": PackedFloat32Array(0, 0.2, 0.3, 0.36666667, 0.4, 0.46666667, 0.56666666, 0.6333333, 0.7, 0.76666665, 0.86529994, 0.93333334, 1)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_o2tjn"]
+_data = {
+&"RESET": SubResource("Animation_d4v33"),
+&"new_animation": SubResource("Animation_my26j")
+}
+
 [node name="torch" type="StaticBody3D" unique_id=1415986778]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+script = ExtResource("1_my26j")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=203834106]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
@@ -20,3 +57,7 @@ shape = SubResource("BoxShape3D_pa17o")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5367751, 0)
 light_color = Color(0.78431374, 0.70980394, 0, 1)
 light_energy = 0.75
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=263168786]
+libraries/ = SubResource("AnimationLibrary_o2tjn")
+autoplay = &"new_animation"
