@@ -382,7 +382,7 @@ omni_range = 18.745
 omni_shadow_mode = 0
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=730424591]
-quality = 3
-bounces = 5
+quality = 2
+bounces = 6
 generate_probes_subdiv = 4
 light_data = ExtResource("23_pm3ni")
