@@ -385,6 +385,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_tugg1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8470799, 0)
 light_color = Color(0.94486505, 0.822031, 0.72593063, 1)
 omni_range = 18.745
+omni_attenuation = 0.92
 omni_shadow_mode = 0
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=730424591]

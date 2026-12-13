@@ -101,10 +101,12 @@ func _process(_delta: float) -> void:
 			#print('touching')
 			if close_object == couch:
 				#print("couch")
-				couch_popup.visible = true
+				if couch.movement < 0:
+					couch_popup.visible = true
 				if Input.is_action_just_pressed("interact"):
 					print("click")
 					couch.moving = true
+					interactable_objects.erase(couch)
 			elif close_object == book1:
 				if Input.is_action_just_pressed("interact"):
 					print("click")
