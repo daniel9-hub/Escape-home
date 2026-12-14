@@ -25,6 +25,7 @@
 [ext_resource type="ArrayMesh" uid="uid://dkewekjujicic" path="res://meshes/tv.obj" id="22_y6deb"]
 [ext_resource type="Texture2D" uid="uid://cxs26g16gtm6h" path="res://blender-and-glb-files/textures/tv_texture.png" id="23_og1vs"]
 [ext_resource type="LightmapGIData" uid="uid://dj6ruu858qkvp" path="res://scenes/main.lmbake" id="23_pm3ni"]
+[ext_resource type="Texture2D" uid="uid://dfhkxvfh0gdef" path="res://2d_assets/endscreen.png" id="26_2wyq8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jbj1t"]
 sky_top_color = Color(0.0052249613, 0.003483751, 0.048530936, 1)
@@ -393,3 +394,15 @@ quality = 2
 bounces = 6
 generate_probes_subdiv = 4
 light_data = ExtResource("23_pm3ni")
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=1255855641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50430596, 0.8343842, 9.615732)
+light_color = Color(0.30503115, 0.6439083, 0.99999994, 1)
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="OmniLight3D3" unique_id=879413967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8649226, 0.058096886, -0.0011749268)
+light_color = Color(0.05198098, 0.77921176, 0.43201926, 1)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1685101698]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 2.299089, 12.961628)
+texture = ExtResource("26_2wyq8")
