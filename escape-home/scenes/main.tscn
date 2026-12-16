@@ -392,7 +392,7 @@ omni_shadow_mode = 0
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=730424591]
 quality = 2
 bounces = 6
-generate_probes_subdiv = 4
+generate_probes_subdiv = 3
 light_data = ExtResource("23_pm3ni")
 
 [node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=1255855641]
